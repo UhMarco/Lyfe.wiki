@@ -1,4 +1,4 @@
 **Wiki**
 ***
-* [Home] (https://github.com/UhMarco/Lyfe/wiki)
+* [Home](https://github.com/UhMarco/Lyfe/wiki)
 
