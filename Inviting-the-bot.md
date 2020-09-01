@@ -1,3 +1,0 @@
-## How to invite Lyfe to your server
-
-Inviting Lyfe to your server is easy! All you need to do is click [here](https://discord.com/api/oauth2/authorize?client_id=730874220078170122&permissions=519232&scope=bot). The bot requires a few permissions for it to work as intended, so don't remove any permissions it asks for. If your server has a "general" channel, the bot will send an automatic message containing some basic information for you to get started. If there isn't a channel, you can bring this message up by running the `,welcome` command. 
