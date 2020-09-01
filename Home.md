@@ -1,3 +1,3 @@
-Welcome to the Lyfe wiki!
+## Welcome to the Lyfe wiki!
 
 This is still in development
