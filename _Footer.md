@@ -1,0 +1,1 @@
+[Invite the bot](https://discord.com/api/oauth2/authorize?client_id=730874220078170122&permissions=519232&scope=bot) or [join the support server](https://discord.gg/zAZ3vKJ)
